@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fast Food Restaurant</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Welcome to Our Fast Food Restaurant</h1>
+        <nav>
+            <ul>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#order">Order Now</a></li>
+                <li><a href="#contact">Contact Us</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="menu">
+        <h2>Our Menu</h2>
+        <div class="menu-item">
+            <h3>Burger</h3>
+            <p>Price: $5</p>
+            <button onclick="addToOrder('Burger', 5)">Add to Order</button>
+        </div>
+        <div class="menu-item">
+            <h3>Fries</h3>
+            <p>Price: $2</p>
+            <button onclick="addToOrder('Fries', 2)">Add to Order</button>
+        </div>
+        <div class="menu-item">
+            <h3>Soft Drink</h3>
+            <p>Price: $1</p>
+            <button onclick="addToOrder('Soft Drink', 1)">Add to Order</button>
+        </div>
+    </section>
+
+    <section id="order">
+        <h2>Your Order</h2>
+        <ul id="order-list"></ul>
+        <p>Total: $<span id="total-price">0</span></p>
+        <button onclick="placeOrder()">Place Order</button>
+    </section>
+
+    <footer>
+        <p>Contact us at info@fastfoodrestaurant.com</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
